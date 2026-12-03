@@ -14,7 +14,7 @@ that wants a slice of somebody's contacts, once that person has granted it.
 
 The exploration spec (§5.10) originally put the richer family-contact wire
 inside `signet-protocol`. It does not live there. This package is its own
-private repository instead — a deliberate departure from that spec, on record
+repository instead — a deliberate departure from that spec, on record
 as ruling R-1 — because `signet-protocol` is the shared, slow-moving surface
 every Signet consumer depends on, and this wire is still finding its shape.
 Shipping it as a separate package means it can version, break and fix things
@@ -27,8 +27,7 @@ already speaks the v1 rail is most of the way to speaking this one.
 
 ## Install
 
-The repository is **private**. Install it pinned to a commit, with a read
-Personal Access Token (or SSH access) configured for `github.com`:
+The repository is public but not on npm yet. Install it pinned to a commit:
 
 ```bash
 npm install git+https://github.com/forgesworn/signet-contacts.git#<sha>
