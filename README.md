@@ -5,6 +5,8 @@ capability-scoped pairing, a per-grant encrypted projection the owner controls
 what goes into, and a small proposal channel for an app to ask (never demand)
 for a contact to be added or relabelled.
 
+**Needs:** Node.js 22+ or a browser. Nostr relays and a signer, both supplied by the caller, and a contact owner who grants access. No money.
+
 It is a *consumer* SDK. It does not run inside Signet — it runs inside the app
 that wants a slice of somebody's contacts, once that person has granted it.
 
